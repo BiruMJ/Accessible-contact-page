@@ -24,6 +24,16 @@ body, .contact-input, .contact-textarea  {
     width: 900px;
     margin-left: -60px;
 }
+@media(max-width: 600px) {
+    .contact-form-section {
+        flex-direction: column;
+     }
+    .contact-image {
+        order:1;
+        height: 500px;
+        object-fit: cover;
+     }
+}
 .contact-form-heading {
     font-size: 3rem;
     font-weight: bold;
@@ -67,15 +77,3 @@ body, .contact-input, .contact-textarea  {
 .contact-submit-button:hover {
     background-color: #dddddd;
 }
-
-/* 
-Current issues:
-- Placeholder text has poor text contrast.
-- Missing alternative text for images.
-- Missing labels for input fields.
-- Ambiguous button text.
-- Semantic HTML is lacking.
-- Font-sizes are defined in px.
-
-Your final challenge: Use your new superpower to make our contact page accessible!🦸
-*/
