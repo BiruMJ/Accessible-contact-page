@@ -29,9 +29,11 @@ body, .contact-input, .contact-textarea  {
         flex-direction: column;
      }
     .contact-image {
+        width: 100%;
         order:1;
         height: 500px;
         object-fit: cover;
+        margin-left: 0;
      }
 }
 .contact-form-heading {
