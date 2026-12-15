@@ -1,5 +1,5 @@
 function submitForm(event) {
-    if(event) event.preventDefault();
+    if (event) event.preventDefault();
     const input = document.querySelector(".contact-input");
     const submitBtn = document.querySelector(".contact-submit-button");
     
@@ -7,8 +7,5 @@ function submitForm(event) {
         console.log("Details not filled.");
     } else {
         submitBtn.innerHTML = "Submitted ✅!";
-        setTimeout(() => {
-            location.reload();
-        }, 2000);
     }
 }
