@@ -26,18 +26,6 @@ form {
     width: 900px;
     margin-left: -60px;
 }
-@media(max-width: 600px) {
-    .contact-form-section {
-        width: 100%;
-        flex-direction: column;
-     }
-    .contact-image {
-        width: 100%;
-        height: 100%;
-        margin-left: 0;
-        transform: rotate(180deg);
-     }
-}
 .contact-form-heading {
     font-size: 3rem;
     font-weight: bold;
@@ -81,4 +69,17 @@ form {
 }
 .contact-submit-button:hover {
     background-color: #dddddd;
+}
+/* Media Queries for screen <=600px */
+@media(max-width: 600px) {
+    .contact-form-section {
+        width: 100%;
+        flex-direction: column;
+     }
+    .contact-image {
+        width: 100%;
+        height: 100%;
+        margin-left: 0;
+        transform: rotate(180deg);
+     }
 }
