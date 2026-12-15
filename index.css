@@ -3,6 +3,7 @@ html, body {
     padding: 0;
     line-height: 1.5;
     color: #333333;
+    height: 100%;
 }
 body, .contact-input, .contact-textarea  {
     font-family: 'Poppins', sans-serif;
@@ -13,11 +14,16 @@ body, .contact-input, .contact-textarea  {
     overflow: hidden;
     margin: 0 auto;
 }
+#main {
+    flex-grow: 1;
+}
 .contact-form-section {
     display: flex;
     width: 800px;
-    padding: 30px;
     margin: 0 auto;
+}
+form {
+    padding: 30px;
 }
 .contact-image {
     transform: rotate(90deg);
@@ -39,21 +45,22 @@ body, .contact-input, .contact-textarea  {
 .contact-input {
     display: block;
     width: 300px;
-    margin: 5px auto 15px;
+    margin: 5px 0 15px;
     border-radius: 20px;
     padding: 8px 20px;
     font-size: 1rem;
     border: 2px solid #333333;
 }
 .contact-textarea {
+    display: block;
     max-width: 300px;
-    margin: 5px auto 15px;
+    margin: 5px 0 15px;
     padding: 16px 20px;
     border: 2px solid #333333;
     border-radius: 20px;
 }
 .contact-input::-webkit-input-placeholder, .contact-textarea::-webkit-input-placeholder {
-    color: #333333;
+    color: #555555;
 }
 .contact-submit-button {
     border: 2px solid #333333;
@@ -67,15 +74,20 @@ body, .contact-input, .contact-textarea  {
 .contact-submit-button:hover {
     background-color: #dddddd;
 }
-
-/* 
-Current issues:
-- Placeholder text has poor text contrast.
-- Missing alternative text for images.
-- Missing labels for input fields.
-- Ambiguous button text.
-- Semantic HTML is lacking.
-- Font-sizes are defined in px.
-
-Your final challenge: Use your new superpower to make our contact page accessible!🦸
-*/
+/* Media Queries for screen <=600px */
+@media(max-width: 600px) {
+    .contact-page {
+        overflow: visible;
+        max-width: 100%;
+    }
+    .contact-form-section {
+        width: 100%;
+        flex-direction: column;
+     }
+    .contact-image {
+        width: 100%;
+        height: 100%;
+        margin-left: 0;
+        transform: rotate(180deg);
+     }
+}

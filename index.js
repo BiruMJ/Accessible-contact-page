@@ -2,7 +2,7 @@ function submitForm() {
     const input = document.querySelector(".contact-input");
     const submitBtn = document.querySelector(".contact-submit-button");
     if (input.value.trim() === "") {
-        alert("Please submit the form!");
+        console.log("Please fill the details!");
     } else {
         submitBtn.innerHTML = "Submitted ✅!";
     }
