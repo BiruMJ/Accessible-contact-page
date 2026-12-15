@@ -5,8 +5,8 @@ function submitForm() {
         alert("Please submit the form!");
     } else {
         submitBtn.innerHTML = "Submitted ✅!";
+        setTimeout(() => {
+            location.reload();
+        }, 1000);
     }
-    setTimeout(() => {
-        location.reload();
-    }, 1000);
 }
