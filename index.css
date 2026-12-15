@@ -16,8 +16,10 @@ body, .contact-input, .contact-textarea  {
 .contact-form-section {
     display: flex;
     width: 800px;
-    padding: 30px;
     margin: 0 auto;
+}
+form {
+    padding: 30px;
 }
 .contact-image {
     transform: rotate(90deg);
@@ -26,14 +28,14 @@ body, .contact-input, .contact-textarea  {
 }
 @media(max-width: 600px) {
     .contact-form-section {
+        width: 100%;
         flex-direction: column;
      }
     .contact-image {
         width: 100%;
-        order:1;
-        height: 500px;
-        object-fit: cover;
+        height: 100%;
         margin-left: 0;
+        transform: rotate(180deg);
      }
 }
 .contact-form-heading {
@@ -51,15 +53,16 @@ body, .contact-input, .contact-textarea  {
 .contact-input {
     display: block;
     width: 300px;
-    margin: 5px auto 15px;
+    margin: 5px 0 15px;
     border-radius: 20px;
     padding: 8px 20px;
     font-size: 1rem;
     border: 2px solid #333333;
 }
 .contact-textarea {
+    display: block;
     max-width: 300px;
-    margin: 5px auto 15px;
+    margin: 5px 0 15px;
     padding: 16px 20px;
     border: 2px solid #333333;
     border-radius: 20px;
