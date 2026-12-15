@@ -72,6 +72,10 @@ form {
 }
 /* Media Queries for screen <=600px */
 @media(max-width: 600px) {
+    .contact-page {
+        overflow: visible;
+        max-width: 100%;
+    }
     .contact-form-section {
         width: 100%;
         flex-direction: column;
