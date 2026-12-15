@@ -9,6 +9,6 @@ function submitForm(event) {
         submitBtn.innerHTML = "Submitted ✅!";
         setTimeout(() => {
             location.reload();
-        }, 1000);
+        }, 2000);
     }
 }
