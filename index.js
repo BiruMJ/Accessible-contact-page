@@ -1,4 +1,4 @@
-function submitForm(event) {
+function submitForm() {
     const input = document.querySelector(".contact-input");
     const submitBtn = document.querySelector(".contact-submit-button");
     
